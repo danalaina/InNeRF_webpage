@@ -93,7 +93,7 @@
             <span class="author-block">
               <a href="https://danalaina.github.io/">Dan Wang</a><sup>1</sup>,</span>
             <span class="author-block">
-              <a href="https://xrcui.github.io/">Xinrui Cui</a><sup>2</sup>,</span>
+              <a href="https://xrcui.github.io/">Xinrui Cui</a><sup>2</sup> </span>
             <!-- <span class="author-block">
               <a href="https://serge.belongie.com/">Serge Belongie</a><sup>3</sup>,
             </span>
@@ -111,15 +111,6 @@
           <div class="column has-text-centered">
             <div class="publication-links">
               <!-- PDF Link. -->
-              <!-- <span class="link-block">
-                <a href="https://arxiv.org/pdf/2011.12948"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                  </span>
-                  <span>Paper</span>
-                </a>
-              </span> -->
               <span class="link-block">
                 <a href="./static/paper/InNeRF.pdf"
                    class="external-link button is-normal is-rounded is-dark">
@@ -131,6 +122,17 @@
               </span>
 
               <!-- Video Link. -->
+              </div>
+              <!-- Added image for model visualization -->
+              <div class="publication-image" style="margin-top: 1rem;">
+                <img src="./static/images/flow.png" alt="Model visualization" style="max-width:100%;height:auto;">
+              </div>
+              <!-- Description paragraph-->
+              <div class="publication-description" style="margin-top: 1rem; text-align: justify;">
+                <p>
+                  We introduce Interpretable Neural Radiance Fields (InNeRF), a unified Transformer-based framework designed to capture deep correlations between observed and rendered views while integrating this complex information into a generalizable neural radiance field. InNeRF strengthens the interpretability by exploiting geometry and appearance consistency across both surrounding view space and ray-cast space. This framework leverages its internal attention layers to explain the query rendering process, providing insights that align closely with human perception. Experimental results demonstrate that InNeRF achieves superior rendering in both scene-agnostic and per-scene fine-tuning settings, particularly in challenging scenarios where source views are captured from camera poses that differ substantially from the target rendering view.
+                </p>
+              </div>
               <!-- <span class="link-block">
                 <a href="https://www.youtube.com/watch?v=MrKrnHhk8IA"
                    class="external-link button is-normal is-rounded is-dark">
@@ -428,11 +430,22 @@
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@article{wang2026physconvex,
-  title={PhysConvex: Physics-Informed 3D Dynamic Convex Radiance Fields for Reconstruction and Simulation},
-  author={Wang, Dan and Cui, Xinrui and Belongie, Serge and Ramamoorthi, Ravi},
-  journal={arXiv preprint arXiv:2602.18886},
-  year={2026}
+    <pre><code>
+@inproceedings{10.1145/3664647.3681393,
+author = {Wang, Dan and Cui, Xinrui},
+title = {InNeRF: Learning Interpretable Radiance Fields for Generalizable 3D Scene Representation and Rendering},
+year = {2024},
+isbn = {9798400706868},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3664647.3681393},
+doi = {10.1145/3664647.3681393},
+booktitle = {Proceedings of the 32nd ACM International Conference on Multimedia},
+pages = {11004–11012},
+numpages = {9},
+keywords = {network interpretability, neural rendering},
+location = {Melbourne VIC, Australia},
+series = {MM '24}
 }</code></pre>
   </div>
 </section>
